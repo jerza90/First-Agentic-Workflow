@@ -1,0 +1,19 @@
+# Secrets and local credentials
+.env
+credentials.json
+token.json
+
+# Disposable processing files
+tmp/*
+!tmp/.gitkeep
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
